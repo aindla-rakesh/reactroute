@@ -1,0 +1,33 @@
+.navbar {
+  background: #0d6efd;
+  padding: 0.75rem 1rem;
+}
+
+.navbar-list {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-item {
+}
+
+.navbar-link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.4rem 0.75rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar-link:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.navbar-link.active {
+  background: #fff;
+  color: #0d6efd;
+}
